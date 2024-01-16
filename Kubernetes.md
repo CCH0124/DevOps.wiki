@@ -4,3 +4,8 @@
 - [sysdig | evicted](https://sysdig.com/blog/kubernetes-pod-evicted/)
 - [sysdig | rightsize resource-limits](https://sysdig.com/blog/kubernetes-resource-limits/)
 - [sysdig | capacity](https://sysdig.com/blog/kubernetes-capacity-planning/)
+
+## Integrate
+### Helm
+
+[helm | lint](https://redhat-cop.github.io/ci/linting-testing-helm-charts.html)
