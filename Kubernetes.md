@@ -1,0 +1,6 @@
+## Resource
+- [sysdig | limits-requests](https://sysdig.com/blog/kubernetes-limits-requests/)
+- [sysdig | OOM](https://sysdig.com/blog/troubleshoot-kubernetes-oom/)
+- [sysdig | evicted](https://sysdig.com/blog/kubernetes-pod-evicted/)
+- [sysdig | rightsize resource-limits](https://sysdig.com/blog/kubernetes-resource-limits/)
+- [sysdig | capacity](https://sysdig.com/blog/kubernetes-capacity-planning/)
