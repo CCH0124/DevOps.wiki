@@ -6,7 +6,11 @@
 - [sysdig | capacity](https://sysdig.com/blog/kubernetes-capacity-planning/)
 
 ## Authenticating
+- [learnk8s | authentication](https://learnk8s.io/authentication-kubernetes)
 - [learnk8s | auth | authz](https://learnk8s.io/auth-authz)
+- [learnk8s | RBAC](https://learnk8s.io/rbac-kubernetes)
+- [learnk8s | custom authentication](https://learnk8s.io/kubernetes-custom-authentication)
+- [learnk8s | microservice |authentication](https://learnk8s.io/microservices-authentication-kubernetes)
 
 
 ## Integrate
