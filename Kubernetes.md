@@ -4,6 +4,7 @@
 - [sysdig | evicted](https://sysdig.com/blog/kubernetes-pod-evicted/)
 - [sysdig | rightsize resource-limits](https://sysdig.com/blog/kubernetes-resource-limits/)
 - [sysdig | capacity](https://sysdig.com/blog/kubernetes-capacity-planning/)
+- [learnk8s | setting resouce](https://learnk8s.io/setting-cpu-memory-limits-requests)
 
 ## Authenticating
 - [learnk8s | authentication](https://learnk8s.io/authentication-kubernetes)
