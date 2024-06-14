@@ -15,6 +15,13 @@
 
 ## Volume
 - [itnext | understanding-kubernetes-volume-snapshots](https://itnext.io/understanding-kubernetes-volume-snapshots-965de50870eb)
+
+
+## DNS
+
+- [isovalent | dns](https://isovalent.com/blog/post/its-dns/)
+
+
 ## Integrate
 ### Helm
 
