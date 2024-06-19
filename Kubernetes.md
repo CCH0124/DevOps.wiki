@@ -21,6 +21,9 @@
 
 - [isovalent | dns](https://isovalent.com/blog/post/its-dns/)
 
+## POD
+
+- [learnk8s | graceful-shutdown](https://learnk8s.io/graceful-shutdown)
 
 ## Integrate
 ### Helm
