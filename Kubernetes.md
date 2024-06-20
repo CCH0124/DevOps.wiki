@@ -26,7 +26,10 @@
 - [learnk8s | graceful-shutdown](https://learnk8s.io/graceful-shutdown)
 
 ## Scheduling
-[kubernetes | docs | scheduling-framework](https://kubernetes.io/docs/concepts/scheduling-eviction/scheduling-framework/#scheduling-cycle-binding-cycle)
+- [kubernetes | docs | scheduling-framework](https://kubernetes.io/docs/concepts/scheduling-eviction/scheduling-framework/#scheduling-cycle-binding-cycle)
+
+## Auto scaling
+- [learnk8s | autoscaling-strategies](https://learnk8s.io/kubernetes-autoscaling-strategies)
 
 ## Integrate
 ### Helm
