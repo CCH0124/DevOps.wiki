@@ -1,3 +1,12 @@
+1. Load balance
+- URL Path
+2. Location-based service
+- read-heave, no write request
+- QPS high
+- service steless, easy to scale
+
+3. QPS
+## Other
 1. Scaling with GeoDNS
 2. Caching service
 3. Content distribution network
