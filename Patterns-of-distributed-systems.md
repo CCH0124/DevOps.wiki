@@ -54,7 +54,7 @@
 *   **解決方案**: **[預寫日誌 (Write-Ahead Log, WAL)](https://martinfowler.com/articles/patterns-of-distributed-systems/write-ahead-log.html)** 模式。
     *   **概念**: 訊息處理器首先將所有更新的資訊以原子操作*寫入日誌檔案*。一旦寫入完成，即可向呼叫者確認請求已處理。隨後，處理器或另一個組件再從日誌中讀取條目，執行實際的資料更新。
         
-<img width="759" height="412" alt="image" src="https://github.com/user-attachments/assets/86568bc3-cdee-4667-b0b8-4007c9a72a34" />
+        <img width="759" height="412" alt="image" src="https://github.com/user-attachments/assets/86568bc3-cdee-4667-b0b8-4007c9a72a34" />
 
     *   **恢復機制**: 如果節點在更新資料檔案後當機，日誌中會包含足夠的資訊，使節點在重啟後能夠根據日誌內容恢復到一致的狀態。
     *   **重要性**: 預寫日誌提供了關鍵的「韌性 (resilience)」，因為對於已知的先前狀態，日誌中的線性變更序列決定了執行日誌後的最終狀態。這特性對於單一節點的韌性至關重要，並且對於資料複製也極具價值。所有資料庫都使用預寫日誌來實現交易 (transactions)。
@@ -86,20 +86,20 @@ Neptune 進行決策，可能先處理 Bob 的 B1 請求，並拒絕 Alice 的 A
 *   **故障情境**: 如果領導者在將更新完全複製到所有追隨者之前當機，追隨者之間可能會出現不同的資料狀態。
 *   **恢復機制**: 如同單一節點的韌性，如果領導者將變更寫入預寫日誌並將複製視為複製這些日誌條目，那麼追隨者可以透過檢查日誌條目來確定正確的狀態。
 
-<img width="674" height="652" alt="image" src="https://github.com/user-attachments/assets/b0ab8916-830c-4b6b-9dd8-59744d456a5c" />
+      <img width="674" height="652" alt="image" src="https://github.com/user-attachments/assets/b0ab8916-830c-4b6b-9dd8-59744d456a5c" />
 
 *   **多重故障與世代時鐘 (Generation Clock)**: 當多重故障發生時，情況會變得更複雜。例如，舊領導者當機前有未複製的日誌條目，新領導者選出後也當機，導致不同節點對同一日誌索引有不同的未提交條目。
     *   **概念**: **世代時鐘 (Generation Clock)** 是一個隨著每次領導者選舉而遞增的數字，它是領導者與追隨者模式的關鍵要求。每個日誌條目都會標記其所屬的世代。
 
-<img width="683" height="1014" alt="image" src="https://github.com/user-attachments/assets/ff71362d-a0a9-4cdc-a4a8-c4ffe36daed4" />
+          <img width="683" height="1014" alt="image" src="https://github.com/user-attachments/assets/ff71362d-a0a9-4cdc-a4a8-c4ffe36daed4" />
 
     *   **衝突解決**: 當新的領導者被選出時，它會檢查所有可用節點的日誌，尋找未被多數仲裁者提交的條目。如果存在衝突，它會安全地選擇具有更高世代編號的條目。
 
-<img width="756" height="856" alt="image" src="https://github.com/user-attachments/assets/d595964e-fdb4-4349-ba15-4fe09362c2d7" />
+          <img width="756" height="856" alt="image" src="https://github.com/user-attachments/assets/d595964e-fdb4-4349-ba15-4fe09362c2d7" />
 
     *   **過時請求偵測**: 世代時鐘也有助於偵測和拒絕來自舊領導者的過時請求，因為每個請求都包含世代時鐘，節點可以選擇更高世代的請求，拒絕較低世代的請求。
 
-<img width="806" height="781" alt="image" src="https://github.com/user-attachments/assets/a979104d-0862-41e8-8392-666bb2faf053" />
+          <img width="806" height="781" alt="image" src="https://github.com/user-attachments/assets/a979104d-0862-41e8-8392-666bb2faf053" />
 
 ## Todo
 
