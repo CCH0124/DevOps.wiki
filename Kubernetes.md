@@ -41,3 +41,7 @@
 ### Helm
 
 - [helm | lint](https://redhat-cop.github.io/ci/linting-testing-helm-charts.html)
+
+### Monitor
+
+- [opensight | cronjob](https://blog.opensight.ch/kubernetes-cronjob-monitoring/)
