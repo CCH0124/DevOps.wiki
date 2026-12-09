@@ -37,7 +37,13 @@
 ## Network
 - [arthurchiao | k8s-network-policy](https://arthurchiao.art/blog/cracking-k8s-network-policy/)
 
+## CRD
+
+- [k8s-is-about-apis](https://arthurchiao.art/blog/k8s-is-about-apis-zh/#1-k8s-%E7%9A%84%E6%A0%B8%E5%BF%83%E6%98%AF%E5%85%B6-api-%E6%A1%86%E6%9E%B6%E8%80%8C%E9%9D%9E%E5%AE%B9%E5%99%A8)
+- [k8s-is-about-apis](https://arthurchiao.art/blog/k8s-is-about-apis-2-zh/#1-%E5%BC%95%E8%A8%80)
+
 ## Integrate
+
 ### Helm
 
 - [helm | lint](https://redhat-cop.github.io/ci/linting-testing-helm-charts.html)
